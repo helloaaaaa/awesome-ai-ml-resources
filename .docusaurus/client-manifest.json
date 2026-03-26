@@ -1,0 +1,199 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "0e384e19": [
+      976
+    ],
+    "46133e1b": [
+      472
+    ],
+    "564526eb": [
+      766
+    ],
+    "5caa2f80": [
+      341
+    ],
+    "5e95c892": [
+      647
+    ],
+    "9503cbd2": [
+      11
+    ],
+    "9513e7c9": [
+      1
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "aba21aa0": [
+      742
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "1": {
+      "js": [
+        {
+          "file": "assets/js/9513e7c9.4ca839d3.js",
+          "hash": "e5ece6ca79da40d5",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/9513e7c9.4ca839d3.js"
+        }
+      ]
+    },
+    "11": {
+      "js": [
+        {
+          "file": "assets/js/9503cbd2.8cb27317.js",
+          "hash": "72a38b847c5c24c8",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/9503cbd2.8cb27317.js"
+        }
+      ]
+    },
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.b24ed542.js",
+          "hash": "1e38f64cbc5a15dc",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/a94703ab.b24ed542.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.8f33ef35.js",
+          "hash": "924246e11f16b20f",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/a7bd4aaa.8f33ef35.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.7fff9e7d.js",
+          "hash": "2f40f579f4d20be5",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/237.7fff9e7d.js"
+        }
+      ]
+    },
+    "341": {
+      "js": [
+        {
+          "file": "assets/js/5caa2f80.a8191bcc.js",
+          "hash": "46be24d68da28f94",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/5caa2f80.a8191bcc.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.744ebf7f.js",
+          "hash": "17d12740b3bfd019",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/runtime~main.744ebf7f.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.f1b21b2c.js",
+          "hash": "c66b69e3468f19f5",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/17896441.f1b21b2c.js"
+        }
+      ]
+    },
+    "472": {
+      "js": [
+        {
+          "file": "assets/js/46133e1b.822af375.js",
+          "hash": "c174cf7c339e70b9",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/46133e1b.822af375.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.516cdee9.js",
+          "hash": "6abfd1d676750c8b",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/5e95c892.516cdee9.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.8644cd5b.js",
+          "hash": "166cb6b6a5ab274c",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/aba21aa0.8644cd5b.js"
+        }
+      ]
+    },
+    "766": {
+      "js": [
+        {
+          "file": "assets/js/564526eb.e961264c.js",
+          "hash": "ae3aa8c2c2c5120e",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/564526eb.e961264c.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.55832dad.js",
+          "hash": "aee11657609caed1",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/main.55832dad.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.40580a2e.css",
+          "hash": "35f462ef9478e567",
+          "publicPath": "/awesome-ai-ml-resources/assets/css/styles.40580a2e.css"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.36cdc461.js",
+          "hash": "cc8239805296be9b",
+          "publicPath": "/awesome-ai-ml-resources/assets/js/0e384e19.36cdc461.js"
+        }
+      ]
+    }
+  }
+}

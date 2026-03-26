@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Awesome AI/ML Resources",
+  "description": "This repository contains free resources and a roadmap to learn Machine Learning and Artificial Intelligence in 2025.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/awesome-ai-ml-resources/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/armankhondker/awesome-ai-ml-resources/edit/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "resourcesSidebar",
+  "next": {
+    "title": "Awesome AI/ML Books",
+    "permalink": "/awesome-ai-ml-resources/books"
+  }
+}

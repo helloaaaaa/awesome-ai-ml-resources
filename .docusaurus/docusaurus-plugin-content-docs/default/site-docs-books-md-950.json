@@ -1,0 +1,27 @@
+{
+  "id": "books",
+  "title": "Awesome AI/ML Books",
+  "description": "A curated list of awesome books to learn Artificial Intelligence and Machine Learning.",
+  "source": "@site/docs/books.md",
+  "sourceDirName": ".",
+  "slug": "/books",
+  "permalink": "/awesome-ai-ml-resources/books",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/armankhondker/awesome-ai-ml-resources/edit/main/docs/books.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "resourcesSidebar",
+  "previous": {
+    "title": "Awesome AI/ML Resources",
+    "permalink": "/awesome-ai-ml-resources/intro"
+  },
+  "next": {
+    "title": "Awesome AI/ML Interview Prep",
+    "permalink": "/awesome-ai-ml-resources/interviews"
+  }
+}

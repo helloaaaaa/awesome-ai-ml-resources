@@ -1,0 +1,27 @@
+{
+  "id": "interviews",
+  "title": "Awesome AI/ML Interview Prep",
+  "description": "Resources to help you prepare for AI/ML job interviews.",
+  "source": "@site/docs/interviews.md",
+  "sourceDirName": ".",
+  "slug": "/interviews",
+  "permalink": "/awesome-ai-ml-resources/interviews",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/armankhondker/awesome-ai-ml-resources/edit/main/docs/interviews.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "resourcesSidebar",
+  "previous": {
+    "title": "Awesome AI/ML Books",
+    "permalink": "/awesome-ai-ml-resources/books"
+  },
+  "next": {
+    "title": "Awesome AI/ML Newsletters",
+    "permalink": "/awesome-ai-ml-resources/newsletters"
+  }
+}
