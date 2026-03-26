@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#2563eb"/>
+  <path d="M60 20L80 40V60L60 80L40 60V40L60 20Z" fill="white" fill-opacity="0.9"/>
+  <path d="M60 30L75 45V55L60 70L45 55V45L60 30Z" fill="#2563eb"/>
+  <circle cx="60" cy="50" r="8" fill="#f97316"/>
+  <path d="M40 85L60 95L80 85" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <path d="M35 75L45 80" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M85 75L75 80" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

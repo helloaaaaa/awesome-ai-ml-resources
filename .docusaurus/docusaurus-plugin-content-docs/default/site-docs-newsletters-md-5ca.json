@@ -1,0 +1,27 @@
+{
+  "id": "newsletters",
+  "title": "Awesome AI/ML Newsletters",
+  "description": "Stay updated with the latest in AI/ML news and trends.",
+  "source": "@site/docs/newsletters.md",
+  "sourceDirName": ".",
+  "slug": "/newsletters",
+  "permalink": "/awesome-ai-ml-resources/newsletters",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/armankhondker/awesome-ai-ml-resources/edit/main/docs/newsletters.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "resourcesSidebar",
+  "previous": {
+    "title": "Awesome AI/ML Interview Prep",
+    "permalink": "/awesome-ai-ml-resources/interviews"
+  },
+  "next": {
+    "title": "Awesome AI/ML Projects",
+    "permalink": "/awesome-ai-ml-resources/projects"
+  }
+}

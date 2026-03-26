@@ -1,0 +1,53 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/awesome-ai-ml-resources/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/awesome-ai-ml-resources/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "books",
+              "path": "/awesome-ai-ml-resources/books",
+              "sidebar": "resourcesSidebar"
+            },
+            {
+              "id": "interviews",
+              "path": "/awesome-ai-ml-resources/interviews",
+              "sidebar": "resourcesSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/awesome-ai-ml-resources/intro",
+              "sidebar": "resourcesSidebar"
+            },
+            {
+              "id": "newsletters",
+              "path": "/awesome-ai-ml-resources/newsletters",
+              "sidebar": "resourcesSidebar"
+            },
+            {
+              "id": "projects",
+              "path": "/awesome-ai-ml-resources/projects",
+              "sidebar": "resourcesSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "resourcesSidebar": {
+              "link": {
+                "path": "/awesome-ai-ml-resources/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

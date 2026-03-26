@@ -1,0 +1,23 @@
+{
+  "id": "projects",
+  "title": "Awesome AI/ML Projects",
+  "description": "A curated list of AI/ML projects for different skill levels.",
+  "source": "@site/docs/projects.md",
+  "sourceDirName": ".",
+  "slug": "/projects",
+  "permalink": "/awesome-ai-ml-resources/projects",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/armankhondker/awesome-ai-ml-resources/edit/main/docs/projects.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "resourcesSidebar",
+  "previous": {
+    "title": "Awesome AI/ML Newsletters",
+    "permalink": "/awesome-ai-ml-resources/newsletters"
+  }
+}
